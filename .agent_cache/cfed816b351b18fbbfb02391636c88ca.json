@@ -1,0 +1,4 @@
+{
+  "request": "q:hi",
+  "response": "Hello! I'm your Spring MVC assistant.\n\nHow can I help you today with your Spring MVC project? I can assist with:\n*   Understanding Spring MVC concepts.\n*   Designing your application structure (controllers, services, repositories, entities).\n*   Troubleshooting issues.\n*   Providing code examples.\n*   And more!\n\nWhat are you working on?"
+}
